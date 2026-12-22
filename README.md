@@ -60,7 +60,7 @@ Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 21 internshi
 
 ## Follow updates
 
-Choose **Watch → Custom → Releases** on this repository to receive release notifications when releases are published. Updates and release digests are not yet automated. Check the snapshot timestamp above before using the list.
+Choose **Watch → Custom → Releases** on this repository to receive release notifications when releases are published. Check the snapshot timestamp above before using the list.
 
 ## Suggest a correction
 

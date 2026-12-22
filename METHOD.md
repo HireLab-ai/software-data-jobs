@@ -14,4 +14,4 @@ Rows are ordered by publication date, newest first. Repeated application URLs fr
 
 The README shows at most 20 internships and 20 full-time roles. Full lists have at most 200 rows per page and stay below 400 KiB. JSON preserves the public values. CSV prefixes formula-like cells with an apostrophe for spreadsheet safety.
 
-Updates and release digests are not yet automated. The snapshot timestamp is the reference for freshness.
+Each list is a dated snapshot. The snapshot timestamp is the reference for freshness.
