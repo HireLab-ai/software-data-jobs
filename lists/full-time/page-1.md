@@ -9,11 +9,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Resource Management Concepts, Inc&#46; | Systems Administrator Level III &#40;SA3&#41; - Common Engineering Team | Crane, IN, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/D92B5A3900>) |
 | HireHawk | Senior Data Engineer &#40;Remote&#41; &#124; United States | Remote, Chicago, IL, US; Remote, Portland, OR, US | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/167C0C0C22>) |
 | HireHawk | Data Engineer III &#40;Remote&#41; &#124; United States | Remote, Chicago, IL, US; Remote, Portland, OR, US | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/71E43C4B59>) |
-| Weekday AI | Manager SAP FICO Product Quality Engineering | Bengaluru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/C460BEE5B2>) |
-| Weekday AI | Full Stack Developer | Bengaluru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/7346B01DBD>) |
-| Weekday AI | Cloud Product Manager | Noida, UP, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/A8B8267B5E>) |
-| Weekday AI | Quantitative Developer | Bengaluru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/6FEDD71BBA>) |
-| Weekday AI | Senior &#46;Net Developer - SQL | Pune, MH, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/2F441673C9>) |
 | Leading Path Consulting | Tools Developer - SME - TS/SCI FSP | McLean, VA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/505515257B>) |
 | Asahi Glassplant UK Ltd | Software Development Engineer in Test | Royston, Hertfordshire, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/5EADE99725>) |
 | iKnowHow Group | Cybersecurity Forward Deployed Engineer | Remote, GR | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/CF643ED367>) |
@@ -21,12 +16,9 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | iKnowHow Group | Cloud Security Engineer | Remote, GR | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/C973447984>) |
 | iKnowHow Group | Cybersecurity Analyst | Athens, Attica, GR | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/FE5190FB06>) |
 | iKnowHow Group | Cybersecurity Business Analyst / PMO | Athens, Attica, GR | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/376F04509B>) |
-| Weekday AI | Machine Learning Engineer | Bengaluru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/1B3A632586>) |
 | Weekday AI | Software Engineer | Manila, Metro Manila, PH | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/DA2F14B7EE>) |
 | Hilo By Aktiia | Senior Backend Engineer Architecture &#40;m/f/d&#41; | Remote, DE; Remote, ES; Remote, FR; Remote, IE; Remote, PT; Remote, RS | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/D83DC2942F>) |
 | Voxidea-Stafi | 01&#46; Software Engineer with Twilio Exp&#46; &#124; Fully Remote &#124; USD Payments | Remote, CO; Remote, GT; Remote, HN; Remote, MX; Remote, SV | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/11A7C90CF6>) |
-| Weekday AI | Full Stack Developer &#40;&#46;Net &#43; React&#41; | Hyderabad, TS, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/E67D935AB7>) |
-| Weekday AI | &#46;Net Developer | Pune, MH, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/824B26B862>) |
 | New Flyer | CNC Programmer - Weekend Shift | Shepherdsville, KY, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/F88A0751C4>) |
 | CATHEXIS | Senior Readiness Data Analyst | Arlington, VA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/36716D13E8>) |
 | CATHEXIS | Senior Data Engineer | Arlington, VA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/0F408C68F1>) |
@@ -39,8 +31,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | EUROPEAN DYNAMICS | SECOPS Expert &#40;Cloud&#41; | Strasbourg, Grand Est, FR | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/7FDBF4772F>) |
 | The Very Group | Principal Software Engineer - Java | Liverpool, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/1D5F6B98BF>) |
 | Ascendis Pharma | Developer Experience Architect | Hellerup, Capital Region of Denmark, DK | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/A451569EBA>) |
-| Proximity Works | Senior Data Engineer | Bengaluru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/E35656B32D>) |
-| Proximity Works | Senior Software Engineer - GoLang | Bengaluru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/DB79068E4F>) |
 | OpenDataJobs | Senior Data Scientist | Ashburn, VA, US; Washington, DC, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/B284D41873>) |
 | OpenDataJobs | Senior Data Analyst | Washington, DC, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/02D6D8E647>) |
 | Fuku | Principal Data Analyst | Singapore, SG | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/5232554640>) |
@@ -64,9 +54,7 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Activate Interactive Pte Ltd | Software Engineer - A26510 | Singapore, SG | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/2541C38222>) |
 | CoverGo | Senior Cloud Infrastructure Engineer - Fully Remote | Remote, AR | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/89C35E2FDD>) |
 | Activate Interactive Pte Ltd | Software Engineer &#40;Full Stack&#41; - A26436 | Singapore, SG | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/312ABAE98C>) |
-| Gigmo Solutions | IT Support Manager | Gurugram, HR, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/8EB752C604>) |
 | Funding Societies &#124; Modalku Group | &#40;Senior&#41; Data Scientist - Credit Risk | Remote, VN | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/4BF1E11ABC>) |
-| Weekday AI | Lead DevOps Engineer | Bengaluru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/A0E12579EA>) |
 | Datacom | Associate Network Engineer | Adelaide, SA, AU; Perth, WA, AU | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/31A224582B>) |
 | Xtremax Pte&#46; Ltd&#46; | Cloud Engineer | Bangkok, TH | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/C4DD8FA294>) |
 | Amartha | Senior Data Scientist | South Jakarta, South Jakarta City, ID | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/B63105C647>) |
@@ -80,7 +68,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Capgemini | FBS - Data Engineer - SQL and Snowflake | Remote, IN | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/9EDA5273C3>) |
 | AppGate Cybersecurity, Inc&#46; | Senior DevOps/Infrastructure Engineer | New York, NY, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/50A5A75FBF>) |
 | Fenix24 | Software Engineer | Remote, US | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/1F363B4460>) |
-| Capgemini | FBS - Agile Dev Team Member II - UiPath Developer | Hyderabad, TS, IN; Pune, MH, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/9E9A07539E>) |
 | Leading Path Consulting | Software Engineer - Expert | Reston, VA, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/6DDCFEA480>) |
 | Fenix24 | Senior Software Engineer | Remote, US | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/03ED67F5F9>) |
 | AppGate Cybersecurity, Inc&#46; | Senior/Staff/Principal Backend Appliance Engineer | New York, NY, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/3EC81D489A>) |
@@ -94,23 +81,15 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Gridium | Senior Software Engineer, Data Products | Remote, US | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/A7C69EC778>) |
 | TherapyNotes&#46;com | Cloud Systems Engineer - Infrastructure | Remote, Philadelphia, PA, US | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/E280D07E6D>) |
 | Cascade Engineering Technologies | CNC Programmer- Aerospace Manufacturing | Canby, OR, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/4846B05CE3>) |
-| Weekday AI | Python AWS Developer | Chennai, TN, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/471FBD7429>) |
-| Weekday AI | DevOps Manager | Bengaluru, KA, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/5D03D95DFC>) |
-| Weekday AI | Lead Backend Engineer | Bengaluru, KA, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/BFC92EC514>) |
-| Weekday AI | Angular Developer | Chennai, TN, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/3F1952FBAF>) |
-| Weekday AI | Cloud Lead | Mumbai, MH, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/4BCD1A3158>) |
 | Delaware Nation Industries | Help Desk Technician - 304204 | Rome, NY, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/57E151F558>) |
 | Digi2al Limited | Senior Machine Learning Engineer &#40;SC Cleared or DV Cleared&#41; | Bristol, England, GB; Portsmouth, England, GB | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/9AC0A1FB41>) |
 | Antenna Group | Cybersecurity Engineer &#40;OTT Platform&#41; | Kifisia, Attica, GR | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/FEE03F07CA>) |
 | Zaelab | Senior Front-End Developer | Remote, Guadalajara, Jal&#46;, MX | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/625D41A99D>) |
 | Arival Bank | DevOps Engineer | Remote, CY | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/DCB70D6CC1>) |
 | Ooak | Senior Data Engineer | Paris, Île-de-France, FR | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/4BDF3F79D7>) |
-| Weekday AI | Cybersecurity Product Manager | Bengaluru, KA, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/670ABEB780>) |
 | Treatwell | CRM Systems Administrator &#40;Hubspot&#41; | London, England, GB; Milan, Metropolitan City of Milan, IT | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/82564CA3BF>) |
-| Weekday AI | Backend Architect | Bengaluru, KA, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/B87990CC2F>) |
 | FusionHit | Senior Fullstack Software Engineer &#40;Frontend-focused&#41; | Remote, AR; Remote, BR; Remote, CO; Remote, PE | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/6DEEC05C8A>) |
 | FusionHit | Senior Fullstack Software Engineer &#40;Backend-focused, Java/Spring Boot&#41; | Remote, AR; Remote, BR; Remote, CO; Remote, PE | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/9E0B97AF06>) |
-| Weekday AI | ServiceNow Developer | Bengaluru, KA, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/49107AE263>) |
 | Lucky Rabbit | Ruby on Rails/Frontend Developer - Remote | Remote, Washington, DC, US | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/E197B4D96B>) |
 | Almag Aluminum | Senior Technical IT Support | Brampton, ON, CA | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/E7A7A7CF8C>) |
 | OpenDataJobs | Software Engineer, AWS and Python | Remote, Washington, DC, US | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/4A2571EE92>) |
@@ -122,7 +101,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Purple Rock IT Solutions | Managed IT Support Engineer &#40;L2&#41; - MSP | Dubai, AE | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/5A9CC0C969>) |
 | Sawhorse Productions | Roblox Developer | Remote, Los Angeles, CA, US | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/4584950A2D>) |
 | Valleysoft | Senior ServiceNow Front-End / UI Builder Developer | Remote, Cairo, Cairo Governorate, EG | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/67B4EE19CA>) |
-| Two95 International Inc&#46; | Lead Backend Developer &#40;&#46;NET&#41; | Chennai, TN, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/C373F943BA>) |
 | KOPE AI Ltd | Full Stack Developer | Remote, GB | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/EFF5686053>) |
 | BETBY | Fullstack Developer | Remote, AM; Remote, ES; Remote, GE; Remote, LV; Remote, PL; Remote, RS | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/7DDEF3D8FC>) |
 | ProArch | Director, Cybersecurity Consulting | Atlanta, GA, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/1EA55A4251>) |
@@ -132,10 +110,8 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | GoTymeX | Senior Data Engineer - Personal Loans | Ho Chi Minh City, VN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/DA3DD6D2BF>) |
 | CodeLink | Senior Full-stack Developer &#40;Javascript/Python&#41; | Da Nang, Hai Chau, VN; Hanoi, VN; Ho Chi Minh City, Ho Chi Minh, VN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/89BEE0B440>) |
 | Libertex Europe | Senior Full-Stack Developer | Limassol, CY; Nicosia, CY | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/6EED36A914>) |
-| Smartstream Limited | SMSTR155 - Software Engineer | Bengaluru, KA, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/B5AE74706B>) |
 | Visioneers | IT &amp; Cybersecurity Lead | Dubai, AE | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/E1C1425FA1>) |
 | Sperasoft | C&#43;&#43; Developer | Yerevan, AM | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/FA732FAA31>) |
-| Marketnode | Senior DevOps Engineer | Bengaluru, KA, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/352F874D2F>) |
 | TMGM | Machine Learning Engineer - Trading Solutions | Sydney, NSW, AU | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/19884DBB91>) |
 | Activate Interactive Pte Ltd | Data Engineer - A26466 | Singapore, SG | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/14B5FE5AD2>) |
 | Pathlight School / Autism Resource Centre &#40;Singapore&#41; | IT Support Engineer | Singapore, Central Singapore, SG | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/4993DB13F3>) |
@@ -177,7 +153,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Castle Trust Bank | Lead Business Intelligence Developer | Basingstoke, England, GB | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/9E330FCE12>) |
 | Globaldev Group | Senior BI Developer | Remote, PL; Remote, UA | remote | 2026-12-18 | [Apply](<https://apply.workable.com/j/265E2CC5E4>) |
 | InTTrust | Network, Security &amp; Cloud Infrastructure Engineer | Agia Paraskevi, North Athens, GR | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/026FD8BC56>) |
-| ZainTECH | Solution Engineer II - Cloud Security | Kochi, KL, IN | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/5C34DE38B7>) |
 | Activate Interactive Pte Ltd | Software Engineer - A26502 | Singapore, SG | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/084A964E53>) |
 | Activate Interactive Pte Ltd | Software Engineer - A26452 | Singapore, SG | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/8691EE28A8>) |
 | Visioneers | Real-Time Creative Developer | Dubai, AE | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/4674F3273C>) |
@@ -185,8 +160,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Quick Release | ALTEN PDM - Configuration and Product Data Analyst | Birmingham, England, GB; Bristol, England, GB; Coventry, England, GB; Derby, England, GB; London, England, GB | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/7180E0E2C5>) |
 | Inventi | Lead DevOps Engineer | Vilnius, Vilnius City Municipality, LT | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/E4DE832719>) |
 | Sword Group | Senior Network Engineer | Aberdeen, Scotland, GB | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/BBC44D3051>) |
-| Weekday AI | Data Scientist | Bengaluru, KA, IN | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/C0E982C82D>) |
-| tsc | DevOps Engineer | Ahmedabad, GJ, IN | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/C93F8B24F8>) |
 | Ajaib | Backend Engineer - US Stocks | Jakarta, ID | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/4B5C584DE2>) |
 | Two95 International Inc&#46; | Automation Developer | Bayan Lepas, Penang, MY | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/8F6E72A58B>) |
 | LEAP Legal Software | DevOps Engineer | Sydney, NSW, AU | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/426E9DDA17>) |
@@ -206,3 +179,30 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Freelance Latin America | IT Support Level 2 | Maracaibo, Zulia, VE | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/76F727F151>) |
 | Datacom | Senior Software Engineer &#124; Datapay | Auckland, NZ; Christchurch, Canterbury Region, NZ; Wellington, Wellington Region, NZ | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/A4784F0B86>) |
 | Chooch | Frontend Engineer, Product UI | Remote, US | remote | 2026-12-17 | [Apply](<https://apply.workable.com/j/E14D05C5CD>) |
+| Chooch | DevOps / Cloud Engineer | Remote, US | remote | 2026-12-17 | [Apply](<https://apply.workable.com/j/BFE69A503F>) |
+| Chooch | Backend Software Engineer, Integrations | Remote, US | remote | 2026-12-17 | [Apply](<https://apply.workable.com/j/689A5DA113>) |
+| Devsu | Mid Technical Systems Engineer &#40;Cloud / APIs / Cibersecurity&#41; | Remote, BO; Remote, CO | remote | 2026-12-17 | [Apply](<https://apply.workable.com/j/4FFC30C207>) |
+| Delaware Nation Industries | Power BI Developer | Virginia Beach, VA, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/5245E47FEE>) |
+| talentpluto | Software Engineer | San Francisco, CA, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/A750A78D8E>) |
+| Capgemini | FBS Data Analyst | Remote, BR | remote | 2026-12-17 | [Apply](<https://apply.workable.com/j/8E77DFA0C3>) |
+| Multiplica | Desarrollador FullStack Senior | Lima, Callao Region, PE | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/482CF987F7>) |
+| Sigma Defense | 1812 - Site Reliability Engineer &#40;SRE&#41; | San Diego, CA, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/46FCE7BA2C>) |
+| TherapyNotes&#46;com | Senior Software Developer | Remote, Philadelphia, PA, US | remote | 2026-12-17 | [Apply](<https://apply.workable.com/j/87E1673201>) |
+| Exergy3 | Head of Control, Electrical and Software Engineering &#40;Edinburgh&#41; | Edinburgh, Scotland, GB | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/04C0894DF2>) |
+| Prosync | Embedded System/Software Engineer | Baltimore, MD, US; Miami, FL, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/1A60FC4978>) |
+| Teamswell | Software Developer - AI &amp; LLM Applications | Remote, GT; Remote, HN; Remote, MX; Remote, NI; Remote, SV | remote | 2026-12-17 | [Apply](<https://apply.workable.com/j/7F05DA9388>) |
+| Laborup | CNC Programmer | Santa Ana, CA, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/DD0F503D36>) |
+| ALUMIL | IT Support Engineer Trainee &#40;Kilkis/ Thessaloniki&#41; &#124; InAlumil 4 | Kilkis, Central Macedonia, GR; Thessaloniki, Central Macedonia, GR | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/361FFF77E0>) |
+| ReversingLabs | Senior DevOps Engineer | Zagreb, Grad Zagreb, HR | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/6FD8A787CA>) |
+| InTTrust | Senior Cloud &amp; Platform Engineer | Agia Paraskevi, North Athens, GR | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/1A8AFBB655>) |
+| The Faulkner Automotive Group | IT Support Technician | Feasterville-Trevose, PA, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/B50440452B>) |
+| Phoenix Software | VMware Cloud Foundation &#40;VCF&#41; Delivery Consultant | Remote, GB | remote | 2026-12-17 | [Apply](<https://apply.workable.com/j/A9CE38B18B>) |
+| Jiffy | Agentic Software Engineers &#40;Staff/Principal Level&#41; | Austin, TX, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/CC6CFEE70C>) |
+| Jiffy | Agentic Software Engineers &#40;Staff/Principal level&#41; | New York, NY, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/EE2DAF76F6>) |
+| Jiffy | Agentic Software Engineer &#40;Staff/Principal Level&#41; | Miami, FL, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/299E487FB3>) |
+| Valsoft Corporation | DevOps Engineer / Platform Engineer - KLPTK | Beirut, LB | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/9A343148CE>) |
+| XTM International | Senior &#46;NET / Full Stack Developer | Montreal, QC, CA | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/6CFDC4AADD>) |
+| Sperasoft | C&#43;&#43; Developer | Belgrade, City of Belgrade, RS | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/101EFB7E4A>) |
+| Sperasoft | Unreal Engine 4/5 C&#43;&#43; Developer | Yerevan, AM | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/94C53C95F0>) |
+| Sperasoft | Unreal Engine 4/5 C&#43;&#43; Developer | Belgrade, City of Belgrade, RS | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/17A1C3E5A5>) |
+| Ali Professional | Software Engineer Java | Rome, Metropolitan City of Rome Capital, IT | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/5DF0691FE4>) |

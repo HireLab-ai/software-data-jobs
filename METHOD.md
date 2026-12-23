@@ -6,6 +6,8 @@ Snapshot: 2026-12-22T19:07:21.262Z. Source scope: workable. This list covers the
 
 A role appears only when it is active in the supplied successful snapshot, its scrape timestamp matches the snapshot, and its publication date falls within the preceding 30 days. Missing, invalid and future dates are excluded. The publication date is the date supplied by the source, which may reflect a repost. A listing can close after this check. Confirm its current requirements and availability on the application page.
 
+India-only roles are excluded. Roles with a listed location outside India or an unresolved additional location remain eligible. Country information from the source takes priority over display text.
+
 Internships use an explicit source internship type or an internship title, excluding titles that run internship programs. Internships appear in their own list even when the source also calls them full-time. Full-time roles require an explicit full-time source type. Unknown types and titles that conflict with full-time employment are excluded. Other employment arrangements are outside these lists.
 
 Fields are assigned by English title keywords and ordered matching rules. Some ambiguous developer titles are excluded. Unmatched titles are omitted. The rules can miss or misclassify roles, including titles in other languages. Seniority is not filtered. Remote does not establish work authorization or a worldwide hiring area.
